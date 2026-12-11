@@ -185,13 +185,15 @@
       }
     },
     {
-      "description": "Due From Governor 12/10/26",
-      "date": "2026-12-04T06:00:00+00:00",
+      "description": "Approved by Governor",
+      "date": "2026-12-10T06:00:00+00:00",
       "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [],
+      "classification": [
+        "executive-signature"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-09T19:01:00Z"
+        "log_file_created": "2026-12-11T22:00:40Z"
       }
     }
   ],
@@ -279,7 +281,7 @@
     "division_id": "ocd-division/country:us/state:ms"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-09T19:01:00Z",
+    "logs_latest_update": "2026-12-11T22:00:40Z",
     "text_extraction_latest_update": "2026-12-09T19:01:47.575023Z"
   }
 }
